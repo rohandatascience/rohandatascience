@@ -4,8 +4,8 @@ Data scientist focused on turning messy data into clear, actionable insights.
 
 ## About Me
 
-- 🔭 Currently working on: [Machine Learning Algorithms]
-- 🌱 Learning: [ML]
+- 🔭 Currently working on: Data Science Projects
+- 🌱 Learning: Data Science and Machine learning
 
 ## Tech Stack
 
@@ -21,6 +21,7 @@ Data scientist focused on turning messy data into clear, actionable insights.
 ## Featured Projects
 
 - **[SQL](https://github.com/rohandatascience/SQL)**: Focussed on Advacend SQL Data Analysis.
+- **[ecommerce-sales-analysis](https://github.com/rohandatascience/ecommerce-sales-analysis)**: Project that answers real business questions about an online store's sales using Pandas
 
 ## Certifications & Learning
 
