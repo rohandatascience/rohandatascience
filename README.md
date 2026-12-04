@@ -1,6 +1,6 @@
 # Hi there, I'm Rohan 👋
 
-Data scientist focused on turning messy data into clear, actionable insights.
+Data scientist focused on turning messy data into clear, actionable insights. 
 
 ## About Me
 
